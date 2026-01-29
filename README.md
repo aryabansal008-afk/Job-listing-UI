@@ -12,5 +12,5 @@ A responsive job listing card UI built with React.
 - CSS
 
 ## Setup
--npm install
--npm run dev
+- npm install
+- npm run dev
